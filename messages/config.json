@@ -1,0 +1,10 @@
+{
+  "novouch_channel_name": "no-vouch-pending",
+  "roles_to_remove": [
+    1412724532623441941,
+    1442868494143328381
+  ],
+  "novouch_role_id": 1458516892317646890,
+  "vouched_role_id": 1412724532623441941,
+  "admin_confirm_channel_id": 555555555555555555
+}
