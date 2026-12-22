@@ -1,25 +1,25 @@
 {
   "novouch_prompt": {
     "title": "Vouch Required",
-    "description": "Hey {member_mention}, your roles have been updated.\nPlease leave a vouch in <#{vouch_channel_id}> and click **Done Vouch** below once finished.",
+    "description": "hello {member_mention}, your roles have been updated.\nPlease leave a vouch in <#{vouch_channel_id}> and click **Done Vouch** below once finished.",
     "color": "#FFA500",
     "button_label": "Done Vouch"
   },
   "admin_request": {
     "title": "Vouch Confirmation Request",
-    "description": "**User:** {user_mention} (`{user_id}`)\n**Channel:** {channel_mention}\n\nPlease verify if the user has posted their vouch before approving.",
+    "description": "**user:** {user_mention} \n**Channel:** {channel_mention}\n\nPlease verify if the user has posted their vouch before approving.",
     "color": "#FFD700",
     "approve_button_label": "Approve Vouch",
     "deny_button_label": "Deny"
   },
   "responses": {
-    "command_success": "Updated channel name and roles for {member_mention}.",
-    "wrong_user": "Only the mentioned user can click this button.",
-    "sent_to_admins": "Confirmation sent to the admins. Please wait for approval.",
-    "admin_approved": "Approved by {admin_mention} — {member_mention} received the verified role.",
-    "admin_denied": "Denied by {admin_mention} for <@{user_id}>.",
+    "command_success": "updated channel name and roles for {member_mention}.",
+    "wrong_user": "only the mentioned user can click this button.",
+    "sent_to_admins": "confirmation sent to the admins. Please wait for approval.",
+    "admin_approved": "approved by {admin_mention} — {member_mention} received the verified role.",
+    "admin_denied": "denied by {admin_mention} for <@{user_id}>.",
     "user_verified_notice": "{member_mention}, your vouch has been verified and your role has been updated!",
-    "user_left_server": "User is no longer in the server.",
+    "user_left_server": "user is no longer in the server.",
     "missing_channel_perm": "Error: Bot lacks 'Manage Channels' permission.",
     "missing_role_perm": "Error: Bot lacks 'Manage Roles' permission or its role is below the target roles.",
     "admin_channel_missing": "Admin confirmation channel not found in config.json."

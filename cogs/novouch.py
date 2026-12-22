@@ -28,7 +28,7 @@ class AdminConfirmView(discord.ui.View):
         self.deny_button.label = msgs["admin_request"]["deny_button_label"]
 
     @discord.ui.button(
-        label="Approve Vouch",
+        label="approve vouch",
         style=discord.ButtonStyle.success,
         custom_id="novouch:admin_approve",
     )
@@ -78,7 +78,7 @@ class AdminConfirmView(discord.ui.View):
             )
 
     @discord.ui.button(
-        label="Deny",
+        label="deny vouch",
         style=discord.ButtonStyle.danger,
         custom_id="novouch:admin_deny",
     )
@@ -106,7 +106,7 @@ class DoneVouchView(discord.ui.View):
         self.done_vouch_button.label = msgs["novouch_prompt"]["button_label"]
 
     @discord.ui.button(
-        label="Done Vouch",
+        label="vouched",
         style=discord.ButtonStyle.primary,
         custom_id="novouch:done_vouch",
     )
@@ -176,13 +176,11 @@ class NoVouch(commands.Cog):
         responses = msgs["responses"]
         guild = interaction.guild
 
-        # 1. Rename the current channel
         try:
             await interaction.channel.edit(name=config["novouch_channel_name"])
         except discord.Forbidden:
             return await interaction.followup.send(responses["missing_channel_perm"])
 
-        # 2. Remove configured roles and add the no-vouch role
         roles_to_remove = [
             guild.get_role(role_id)
             for role_id in config["roles_to_remove"]
@@ -202,7 +200,6 @@ class NoVouch(commands.Cog):
         except discord.Forbidden:
             return await interaction.followup.send(responses["missing_role_perm"])
 
-        # 3. Send prompt embed + Done Vouch button
         prompt_layout = msgs["novouch_prompt"]
         embed = discord.Embed(
             title=prompt_layout["title"],
